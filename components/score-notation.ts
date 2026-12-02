@@ -171,6 +171,8 @@ export interface MusicScoreProps {
   source: string;
   /** Generated static URL for an @source MuseScore file. */
   museScoreSource?: string | null;
+  /** Raw score metadata (YAML block) used to synthesize an MDX for conversion. */
+  metadata?: Record<string, unknown> | null;
 }
 
 export type ParsedNotation = Record<
@@ -1161,6 +1163,7 @@ function NotationEyeIcon() {
 export function MusicScore({
   source,
   museScoreSource,
+  metadata,
 }: MusicScoreProps): ReactElement {
   const { sections } = parseScoreNotation(source);
   const { h3: MdxHeading } = useMDXComponents();
@@ -1178,19 +1181,21 @@ export function MusicScore({
       },
       React.createElement(NotationEyeIcon),
     ),
-    museScoreSource
-      ? React.createElement(
-          "button",
-          {
-            type: "button",
-            className: "engraved-score-trigger",
-            "data-engraved-score": museScoreSource,
-            "aria-label": "Display Western notation",
-          },
-          "Display Western notation",
-          React.createElement("span", { "aria-hidden": true }, "↗"),
-        )
-      : null,
+    React.createElement(
+      "button",
+      {
+        type: "button",
+        className: "engraved-score-trigger",
+        "data-engraved-score": JSON.stringify({
+          notation: source,
+          metadata: metadata ?? {},
+          source: museScoreSource ?? undefined,
+        }),
+        "aria-label": "Display Western notation",
+      },
+      "Display Western notation",
+      React.createElement("span", { "aria-hidden": true }, "↗"),
+    ),
     sections.map((section) => {
       const id = headingId(section.title);
       return React.createElement(

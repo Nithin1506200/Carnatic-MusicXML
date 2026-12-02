@@ -176,14 +176,14 @@
           <Chord>
             <durationType>half</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>ri</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -221,14 +221,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>-</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -437,14 +437,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>na</text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -452,10 +452,10 @@
           <Chord>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>D</text>
+            <text><i>Ḍ</i></text>
           </Lyrics>
             <Note>
-              <pitch>67</pitch>
+              <pitch>55</pitch>
               <tpc>15</tpc>
               <tpc2>18</tpc2>
             </Note>
@@ -463,14 +463,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>-</text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -525,10 +525,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -624,14 +624,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>Nne</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -639,10 +639,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>G</text>
+            <text><b>Ġ</b></text>
           </Lyrics>
             <Note>
-              <pitch>62</pitch>
+              <pitch>74</pitch>
               <tpc>16</tpc>
               <tpc2>19</tpc2>
             </Note>
@@ -650,7 +650,7 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>R</text>
+            <text><b>Ṙ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
@@ -660,7 +660,7 @@
               <Accidental>
                 <subtype>accidentalFlat</subtype>
               </Accidental>
-              <pitch>59</pitch>
+              <pitch>71</pitch>
               <tpc>7</tpc>
               <tpc2>10</tpc2>
             </Note>
@@ -705,14 +705,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>ko</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -1214,14 +1214,14 @@
           <Chord>
             <durationType>half</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>sri</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -1236,14 +1236,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>Partha</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -1251,10 +1251,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>G</text>
+            <text><b>Ġ</b></text>
           </Lyrics>
             <Note>
-              <pitch>62</pitch>
+              <pitch>74</pitch>
               <tpc>16</tpc>
               <tpc2>19</tpc2>
             </Note>
@@ -1262,14 +1262,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>M</text>
+            <text><b>Ṁ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>sa</text>
           </Lyrics>
             <Note>
-              <pitch>63</pitch>
+              <pitch>75</pitch>
               <tpc>11</tpc>
               <tpc2>14</tpc2>
             </Note>
@@ -1277,10 +1277,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>G</text>
+            <text><b>Ġ</b></text>
           </Lyrics>
             <Note>
-              <pitch>62</pitch>
+              <pitch>74</pitch>
               <tpc>16</tpc>
               <tpc2>19</tpc2>
             </Note>
@@ -1288,7 +1288,7 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>R</text>
+            <text><b>Ṙ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
@@ -1298,7 +1298,7 @@
               <Accidental>
                 <subtype>accidentalFlat</subtype>
               </Accidental>
-              <pitch>59</pitch>
+              <pitch>71</pitch>
               <tpc>7</tpc>
               <tpc2>10</tpc2>
             </Note>
@@ -1306,10 +1306,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -1332,10 +1332,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -1346,14 +1346,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>G</text>
+            <text><b>Ġ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>-</text>
           </Lyrics>
             <Note>
-              <pitch>62</pitch>
+              <pitch>74</pitch>
               <tpc>16</tpc>
               <tpc2>19</tpc2>
             </Note>
@@ -1361,13 +1361,13 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>R</text>
+            <text><b>Ṙ</b></text>
           </Lyrics>
             <Note>
               <Accidental>
                 <subtype>accidentalFlat</subtype>
               </Accidental>
-              <pitch>59</pitch>
+              <pitch>71</pitch>
               <tpc>7</tpc>
               <tpc2>10</tpc2>
             </Note>
@@ -1375,14 +1375,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>-</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -1463,14 +1463,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>Ra</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -1489,7 +1489,7 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>R</text>
+            <text><b>Ṙ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
@@ -1499,7 +1499,7 @@
               <Accidental>
                 <subtype>accidentalFlat</subtype>
               </Accidental>
-              <pitch>59</pitch>
+              <pitch>71</pitch>
               <tpc>7</tpc>
               <tpc2>10</tpc2>
             </Note>
@@ -1699,10 +1699,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -1710,10 +1710,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>D</text>
+            <text><i>Ḍ</i></text>
           </Lyrics>
             <Note>
-              <pitch>67</pitch>
+              <pitch>55</pitch>
               <tpc>15</tpc>
               <tpc2>18</tpc2>
             </Note>
@@ -1721,10 +1721,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -1743,10 +1743,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>M</text>
+            <text><i>Ṃ</i></text>
           </Lyrics>
             <Note>
-              <pitch>63</pitch>
+              <pitch>51</pitch>
               <tpc>11</tpc>
               <tpc2>14</tpc2>
             </Note>
@@ -1754,10 +1754,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>D</text>
+            <text><i>Ḍ</i></text>
           </Lyrics>
             <Note>
-              <pitch>67</pitch>
+              <pitch>55</pitch>
               <tpc>15</tpc>
               <tpc2>18</tpc2>
             </Note>
@@ -1768,10 +1768,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -1804,12 +1804,12 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṣ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
-              <tpc>17</tpc>
-              <tpc2>20</tpc2>
+              <pitch>46</pitch>
+              <tpc>12</tpc>
+              <tpc2>15</tpc2>
             </Note>
           </Chord>
           <BarLine>
@@ -1993,10 +1993,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -2202,10 +2202,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -2224,13 +2224,13 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>R</text>
+            <text><b>Ṙ</b></text>
           </Lyrics>
             <Note>
               <Accidental>
                 <subtype>accidentalFlat</subtype>
               </Accidental>
-              <pitch>59</pitch>
+              <pitch>71</pitch>
               <tpc>7</tpc>
               <tpc2>10</tpc2>
             </Note>
@@ -2245,10 +2245,10 @@
           <Chord>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -2417,14 +2417,14 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>Soo</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -2432,7 +2432,7 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>R</text>
+            <text><b>Ṙ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
@@ -2442,7 +2442,7 @@
               <Accidental>
                 <subtype>accidentalFlat</subtype>
               </Accidental>
-              <pitch>59</pitch>
+              <pitch>71</pitch>
               <tpc>7</tpc>
               <tpc2>10</tpc2>
             </Note>
@@ -2450,14 +2450,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>sa</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -2638,14 +2638,14 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
           <Lyrics>
             <no>1</no>
             <text>ri</text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -2788,10 +2788,10 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -2874,10 +2874,10 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -2886,10 +2886,10 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -2897,10 +2897,10 @@
           <Chord>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>D</text>
+            <text><i>Ḍ</i></text>
           </Lyrics>
             <Note>
-              <pitch>67</pitch>
+              <pitch>55</pitch>
               <tpc>15</tpc>
               <tpc2>18</tpc2>
             </Note>
@@ -2911,10 +2911,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -3007,10 +3007,10 @@
           <Chord>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><i>Ṣ</i></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>46</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -3126,10 +3126,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -3137,10 +3137,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>D</text>
+            <text><i>Ḍ</i></text>
           </Lyrics>
             <Note>
-              <pitch>67</pitch>
+              <pitch>55</pitch>
               <tpc>15</tpc>
               <tpc2>18</tpc2>
             </Note>
@@ -3148,10 +3148,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -3357,10 +3357,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -3393,10 +3393,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -3633,10 +3633,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -3652,10 +3652,10 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>D</text>
+            <text><i>Ḍ</i></text>
           </Lyrics>
             <Note>
-              <pitch>67</pitch>
+              <pitch>55</pitch>
               <tpc>15</tpc>
               <tpc2>18</tpc2>
             </Note>
@@ -3663,10 +3663,10 @@
           <Chord>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -3685,10 +3685,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>D</text>
+            <text><i>Ḍ</i></text>
           </Lyrics>
             <Note>
-              <pitch>67</pitch>
+              <pitch>55</pitch>
               <tpc>15</tpc>
               <tpc2>18</tpc2>
             </Note>
@@ -3696,10 +3696,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -3746,10 +3746,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><i>Ṇ</i></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -3881,10 +3881,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -3978,10 +3978,10 @@
             <dots>1</dots>
             <durationType>half</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -4000,10 +4000,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -4014,13 +4014,13 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>R</text>
+            <text><b>Ṙ</b></text>
           </Lyrics>
             <Note>
               <Accidental>
                 <subtype>accidentalFlat</subtype>
               </Accidental>
-              <pitch>59</pitch>
+              <pitch>71</pitch>
               <tpc>7</tpc>
               <tpc2>10</tpc2>
             </Note>
@@ -4105,10 +4105,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>G</text>
+            <text><b>Ġ</b></text>
           </Lyrics>
             <Note>
-              <pitch>62</pitch>
+              <pitch>74</pitch>
               <tpc>16</tpc>
               <tpc2>19</tpc2>
             </Note>
@@ -4116,13 +4116,13 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>R</text>
+            <text><b>Ṙ</b></text>
           </Lyrics>
             <Note>
               <Accidental>
                 <subtype>accidentalFlat</subtype>
               </Accidental>
-              <pitch>59</pitch>
+              <pitch>71</pitch>
               <tpc>7</tpc>
               <tpc2>10</tpc2>
             </Note>
@@ -4133,10 +4133,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -4209,10 +4209,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -4365,10 +4365,10 @@
           <Chord>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><b>Ṅ</b></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>81</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -4401,10 +4401,10 @@
           <Chord>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>N</text>
+            <text><b>Ṅ</b></text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
+              <pitch>81</pitch>
               <tpc>17</tpc>
               <tpc2>20</tpc2>
             </Note>
@@ -4991,10 +4991,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -5002,10 +5002,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>G</text>
+            <text><b>Ġ</b></text>
           </Lyrics>
             <Note>
-              <pitch>62</pitch>
+              <pitch>74</pitch>
               <tpc>16</tpc>
               <tpc2>19</tpc2>
             </Note>
@@ -5013,10 +5013,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>M</text>
+            <text><b>Ṁ</b></text>
           </Lyrics>
             <Note>
-              <pitch>63</pitch>
+              <pitch>75</pitch>
               <tpc>11</tpc>
               <tpc2>14</tpc2>
             </Note>
@@ -5024,10 +5024,10 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>G</text>
+            <text><b>Ġ</b></text>
           </Lyrics>
             <Note>
-              <pitch>62</pitch>
+              <pitch>74</pitch>
               <tpc>16</tpc>
               <tpc2>19</tpc2>
             </Note>
@@ -5042,13 +5042,13 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>R</text>
+            <text><b>Ṙ</b></text>
           </Lyrics>
             <Note>
               <Accidental>
                 <subtype>accidentalFlat</subtype>
               </Accidental>
-              <pitch>59</pitch>
+              <pitch>71</pitch>
               <tpc>7</tpc>
               <tpc2>10</tpc2>
             </Note>
@@ -5056,10 +5056,10 @@
           <Chord>
             <durationType>quarter</durationType>
           <Lyrics>
-            <text>S</text>
+            <text><b>Ṡ</b></text>
           </Lyrics>
             <Note>
-              <pitch>58</pitch>
+              <pitch>70</pitch>
               <tpc>12</tpc>
               <tpc2>15</tpc2>
             </Note>
@@ -5089,12 +5089,12 @@
           <Chord>
             <durationType>eighth</durationType>
           <Lyrics>
-            <text>N</text>
+            <text>D</text>
           </Lyrics>
             <Note>
-              <pitch>69</pitch>
-              <tpc>17</tpc>
-              <tpc2>20</tpc2>
+              <pitch>67</pitch>
+              <tpc>15</tpc>
+              <tpc2>18</tpc2>
             </Note>
           </Chord>
           <Chord>

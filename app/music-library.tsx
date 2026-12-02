@@ -33,9 +33,10 @@ import EarTraining from "./ear-training";
 const MuseScoreViewer = lazy(() => import("../components/musescore-viewer"));
 const NotationPlayground = lazy(() => import("./notation-playground"));
 const ConverterCases = lazy(() => import("./converter-cases"));
+const Temperament = lazy(() => import("./temperament"));
 
 /** Tool pages that live outside the generated document list. */
-const TOOL_IDS = new Set(["playground", "cases", "ear-training"]);
+const TOOL_IDS = new Set(["playground", "cases", "ear-training", "temperament"]);
 
 /**
  * The library shell. Only the handful of non-score documents are known at
@@ -763,6 +764,13 @@ export default function MusicLibrary() {
               {activeId === "ear-training" && <i aria-hidden="true" />}
             </button>
             <button
+              className={activeId === "temperament" ? "active" : ""}
+              onClick={() => navigate("temperament")}
+            >
+              <span>Temperament</span>
+              {activeId === "temperament" && <i aria-hidden="true" />}
+            </button>
+            <button
               className={activeId === "playground" ? "active" : ""}
               onClick={() => navigate("playground")}
             >
@@ -820,6 +828,20 @@ export default function MusicLibrary() {
         {activeId === "ear-training" && (
           <div className="content-layout ear-training-layout">
             <EarTraining shortcutsEnabled={!searchOpen && !previewId && !tablePreview && !notationOverviewOpen && !engravedScore && !mobileOpen} />
+          </div>
+        )}
+
+        {activeId === "temperament" && (
+          <div className="content-layout temperament-layout">
+            <Suspense
+              fallback={
+                <div className="document-state" aria-live="polite">
+                  Loading temperament…
+                </div>
+              }
+            >
+              <Temperament shortcutsEnabled={!searchOpen && !previewId && !tablePreview && !notationOverviewOpen && !engravedScore && !mobileOpen} />
+            </Suspense>
           </div>
         )}
 
