@@ -70,6 +70,49 @@ button {
   min-height: 100vh;
 }
 
+.content-layout.sax-tuner-layout { display: block; max-width: 1120px; margin: 0 auto; padding: 34px 28px; }
+.sax-tuner { color: #202846; }
+.sax-tuner header, .sax-tuner-live, .sax-tuner footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.sax-tuner header { margin-bottom: 24px; }
+.sax-tuner h1 { margin: 5px 0; font-size: clamp(28px, 4vw, 42px); letter-spacing: -.04em; }
+.sax-tuner header p, .sax-tuner-note { color: #647084; margin: 0; }
+.sax-tuner-kicker { color: #a42337; font-size: 11px; font-weight: 750; letter-spacing: .16em; }
+.sax-tuner-ref { border: 1px solid #ded3bf; border-radius: 22px; padding: 9px 14px; background: #fffdf7; font-weight: 650; }
+.sax-tuner-card { border: 1px solid #ded3bf; border-radius: 16px; background: #fffdf7; padding: 22px; box-shadow: 0 16px 45px #26232d0c; }
+.sax-tuner-live { padding-bottom: 20px; }
+.sax-tuner-live > div:first-child { display: grid; gap: 2px; }
+.sax-tuner-live span { color: #667086; font-size: 10px; font-weight: 750; letter-spacing: .12em; }
+.sax-tuner-live strong { font-size: 46px; line-height: 1.1; }
+.sax-tuner-live small { color: #586176; font-size: 14px; }
+.sax-tuner-readout { display: grid; grid-template-columns: repeat(3, minmax(95px, 1fr)); width: min(540px, 80vw); margin-top: 10px; border: 1px solid #ded3bf; border-radius: 12px; overflow: hidden; }
+.sax-tuner-readout > div { display: grid; justify-items: center; gap: 2px; padding: 10px 16px; border-right: 1px solid #ded3bf; }
+.sax-tuner-readout > div:last-child { border-right: 0; }
+.sax-tuner-readout strong { color: #a42337; font-size: clamp(24px, 4vw, 36px); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.sax-tuner-readout span { color: #687286; font-size: 10px; font-weight: 700; letter-spacing: .12em; }
+.sax-tuner-mini-graph { position: relative; display: grid; grid-template-columns: 38px minmax(0, 1fr) 38px; align-items: center; gap: 8px; width: min(540px, 80vw); margin-top: 11px; color: #687286; font-size: 10px; font-variant-numeric: tabular-nums; }
+.sax-tuner-mini-graph > span:first-child { text-align: right; }
+.sax-tuner-mini-track { position: relative; height: 78px; overflow: hidden; border: 1px solid #e7dfd3; border-radius: 8px; background: repeating-linear-gradient(to bottom, transparent 0, transparent 18px, #dce8df 19px, transparent 20px), linear-gradient(to bottom, #fbefec, #fff 43%, #e4f3e9 50%, #fff 57%, #fbefec); }
+.sax-tuner-mini-center { position: absolute; z-index: 1; left: 0; right: 0; top: 50%; border-top: 1px dashed #8e9a91; }
+.sax-tuner-mini-track svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.sax-tuner-mini-track polyline { fill: none; stroke: #a42337; stroke-width: 2.6; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; filter: drop-shadow(0 0 3px #a4233760); transition: points 100ms linear; }
+.sax-tuner-mini-track circle { fill: #a42337; stroke: #fff; stroke-width: 1.5; }
+.sax-tuner-mini-graph small { grid-column: 2; text-align: center; margin-top: 2px; }
+.sax-cents-meter { display: flex; align-items: center; gap: 9px; width: min(260px, 65vw); margin-top: 7px; color: #687286; font-size: 12px; }
+.sax-cents-meter > div { position: relative; height: 6px; flex: 1; border-radius: 6px; background: linear-gradient(90deg, #e8a38f, #eadfcb 45%, #59a78c 50%, #eadfcb 55%, #e8a38f); }
+.sax-cents-meter > div::after { content: ""; position: absolute; left: 50%; top: -3px; height: 12px; border-left: 1px solid #768174; }
+.sax-cents-meter i { position: absolute; top: -4px; width: 3px; height: 14px; border-radius: 3px; background: #a42337; transform: translateX(-50%); transition: left 100ms ease-out; }
+.sax-cents-value { font-size: 12px !important; font-variant-numeric: tabular-nums; }
+.sax-tuner-controls { display: flex; flex-wrap: wrap; gap: 9px; }
+.sax-tuner button { border: 1px solid #d8d1c5; border-radius: 8px; padding: 11px 15px; background: white; font-weight: 650; cursor: pointer; }
+.sax-tuner button:disabled { opacity: .45; cursor: default; }
+.sax-tuner button.sax-tuner-start { color: white; background: #a42337; border-color: #a42337; }
+.sax-tuner-chart { height: min(56vh, 460px); min-height: 300px; }
+.sax-tuner-chart canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+.sax-tuner footer { border-top: 1px solid #eee8de; padding-top: 12px; color: #687286; font-size: 12px; }
+.sax-tuner-error { color: #a42337; }
+.sax-tuner-note { margin: 14px 2px; font-size: 13px; }
+@media (max-width: 600px) { .content-layout.sax-tuner-layout { padding: 22px 12px; } .sax-tuner-card { padding: 14px; } .sax-tuner-live { align-items: flex-start; flex-direction: column; } .sax-tuner header { align-items: flex-start; } .sax-tuner-ref { display: none; } .sax-tuner footer { align-items: flex-start; flex-direction: column; gap: 4px; } }
+
 .topbar {
   position: fixed;
   z-index: 50;

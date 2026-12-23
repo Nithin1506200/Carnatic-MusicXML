@@ -34,9 +34,10 @@ const MuseScoreViewer = lazy(() => import("../components/musescore-viewer"));
 const NotationPlayground = lazy(() => import("./notation-playground"));
 const ConverterCases = lazy(() => import("./converter-cases"));
 const Temperament = lazy(() => import("./temperament"));
+const SaxophoneTuner = lazy(() => import("./saxophone-tuner"));
 
 /** Tool pages that live outside the generated document list. */
-const TOOL_IDS = new Set(["playground", "cases", "ear-training", "temperament"]);
+const TOOL_IDS = new Set(["playground", "cases", "ear-training", "temperament", "saxophone-tuner"]);
 
 /**
  * The library shell. Only the handful of non-score documents are known at
@@ -770,6 +771,10 @@ export default function MusicLibrary() {
               <span>Temperament</span>
               {activeId === "temperament" && <i aria-hidden="true" />}
             </button>
+            <button className={activeId === "saxophone-tuner" ? "active" : ""} onClick={() => navigate("saxophone-tuner")}>
+              <span>Saxophone Tuner</span>
+              {activeId === "saxophone-tuner" && <i aria-hidden="true" />}
+            </button>
             <button
               className={activeId === "playground" ? "active" : ""}
               onClick={() => navigate("playground")}
@@ -844,6 +849,8 @@ export default function MusicLibrary() {
             </Suspense>
           </div>
         )}
+
+        {activeId === "saxophone-tuner" && <div className="content-layout sax-tuner-layout"><Suspense fallback={<div className="document-state">Loading tuner…</div>}><SaxophoneTuner /></Suspense></div>}
 
         {activeId === "playground" && (
           <div className="content-layout playground-layout">
